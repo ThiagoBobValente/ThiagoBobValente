@@ -34,5 +34,5 @@ Português (nativo) · Inglês (C1) · Espanhol (C1) · Francês (B1)
 
 ## Contacto
 
-- LinkedIn: https://www.linkedin.com/in/thiago-valente-66b2a41b/
+- LinkedIn: https://www.linkedin.com/in/thiagobobvalente/
 - E-mail: thiagovalente@msn.com
